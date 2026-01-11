@@ -1,0 +1,1048 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /*   Теперь 1rem = 10px. */
+  font-size: 62.5%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1.6rem; /* 16px */
+  overflow-x: hidden; /* Скрывает горизонтальную прокрутку навсегда */
+  width: 100%;
+  position: relative;
+}
+
+:root {
+  --primary-color: #3f5cff;
+}
+
+.container {
+  max-width: 140rem; /* 1400px */
+  margin: 0 auto;
+  padding: 0 7.6rem; /* 76px */
+}
+
+@media (max-width: 76.8rem) {
+  /* 768px */
+  .container {
+    padding: 0 1.6rem; /* 16px */
+  }
+}
+
+.header {
+  margin-top: 4.1rem; /* 41px */
+}
+
+.header__inner {
+  height: 7.8rem; /* 78px */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* 20px */
+}
+
+.lang {
+  background: none;
+  border: none;
+  font-size: 1.8rem; /* 18px */
+  color: #333333;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem; /* 4px */
+  cursor: pointer;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+}
+
+.btn {
+  height: 4.4rem; /* 44px */
+  padding: 0 2rem; /* 20px */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem; /* 14px */
+  border-radius: 0.6rem; /* 6px */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn--primary {
+  background-color: var(--primary-color);
+  color: #fff;
+  position: relative;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 1.6rem; /* 16px */
+}
+
+.btn--primary::after {
+  content: "";
+  position: absolute;
+  bottom: -0.1rem; /* -1px */
+  left: 0;
+  width: 100%;
+  height: 0.4rem; /* 4px */
+  background-color: #2e46d6;
+  border-radius: 0 0 0.6rem 0.6rem;
+}
+
+.btn--outline {
+  background-color: #fff;
+  border: 0.1rem solid #ccc; /* 1px */
+  color: #777;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem; /* 16px */
+}
+
+.burger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.hero {
+  padding-top: 6.8rem; /* 68px */
+  padding-bottom: 9rem; /* 90px */
+}
+
+.hero__inner {
+  display: flex;
+  align-items: center;
+  gap: 12rem; /* 120px */
+}
+
+.hero__content {
+  max-width: 52rem; /* 520px */
+}
+
+.hero h1 {
+  font-size: 7.4rem; /* 74px */
+  font-weight: 700;
+  margin-bottom: 3.5rem; /* 35px */
+  font-family: "Montserrat", sans-serif;
+  color: #2f281e;
+}
+
+.hero__text {
+  color: #544837;
+  margin-bottom: 4.8rem; /* 48px */
+  font-weight: 400;
+  font-size: 2.4rem; /* 24px */
+  font-family: "Montserrat", sans-serif;
+}
+
+.hero__btn {
+  width: 12em;
+  height: 3em;
+  margin-bottom: 4.8rem; /* 48px */
+  font-weight: 800;
+  font-size: 1.6rem; /* 16px */
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+}
+
+.hero__apps {
+  font-size: 1.4rem; /* 14px */
+  color: #777;
+}
+
+.hero__apps > span {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 1.4rem; /* 14px */
+  color: #000000;
+}
+
+.hero__stores {
+  display: flex;
+  gap: 1.2rem; /* 12px */
+  margin-top: 0.4rem; /* 4px */
+}
+
+.hero__image img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 102.4rem) {
+  /* 1024px */
+  .hero__inner {
+    gap: 6rem; /* 60px */
+  }
+}
+
+@media (max-width: 76.8rem) {
+  /* 768px */
+  .hero__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero__content {
+    max-width: none;
+  }
+
+  .hero__stores {
+    justify-content: center;
+  }
+}
+
+.audience {
+  background-color: #f2f2f2;
+  padding: 12rem 0; /* 120px */
+  text-align: center;
+  font-style: normal;
+  font-weight: 800;
+  font-size: 3.6rem; /* 36px */
+  font-family: "Montserrat", sans-serif;
+  color: #2f281e;
+}
+
+.audience span {
+  position: relative;
+}
+
+.audience span::after {
+  content: "";
+  position: absolute;
+  bottom: -0.8rem; /* Чуть увеличил отступ для красоты */
+  left: 50%;
+  transform: translateX(-50%);
+  display: block;
+  height: 0.8rem;
+  width: 40%;
+  background-color: #3a5aff;
+}
+
+.audience h2 {
+  font-size: 3.6rem; /* 36px */
+  margin-bottom: 6rem; /* 60px */
+}
+
+.audience__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem; /* 20px */
+  margin-bottom: 6rem; /* 60px */
+}
+
+.audience__item {
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.audience__item img {
+  width: 6.4rem; /* 64px */
+  height: 6.4rem;
+  object-fit: contain;
+  margin-bottom: 2.4rem; /* 24px */
+}
+
+.audience__item h3 {
+  font-size: 2rem; /* 20px */
+  margin-bottom: 1.2rem; /* 12px */
+  font-family: "Poppins", sans-serif;
+  color: #2f281e;
+}
+
+.audience__item p {
+  font-size: 1.4rem; /* 14px */
+  line-height: 1.6;
+  color: #544837;
+  margin-bottom: 2rem; /* 20px */
+  flex-grow: 1;
+}
+
+.audience__item a {
+  margin-top: auto;
+  font-weight: 700;
+  text-decoration: none;
+  color: #2f281e;
+  font-size: 1.4rem; /* 14px */
+  border-bottom: 0.1rem solid transparent; /* 1px */
+  transition: border 0.3s;
+}
+
+.audience__item a:hover {
+  border-bottom: 0.1rem solid #2f281e;
+}
+
+@media (max-width: 102.4rem) {
+  /* 1024px */
+  .audience__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 76.8rem) {
+  /* 768px */
+  .audience__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 76.8rem) {
+  .audience__grid {
+    grid-template-columns: 1fr; /* Одна колонка */
+    justify-items: center; /* Центрируем элементы грида */
+  }
+
+  .audience__item {
+    align-items: center; /* Текст и иконки по центру внутри карточки */
+    text-align: center;
+    max-width: 35rem; /* Чтобы карточка не была слишком широкой */
+  }
+
+  .audience span::after {
+    width: 80%; /* На узком экране полоска должна быть шире под текстом */
+  }
+}
+
+.carousel {
+  max-width: 159.7rem; /* 1597px */
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.Amazing {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-size: 3.6rem; /* 36px */
+  text-align: center;
+  margin: 1em 0 1.5em 0;
+}
+
+.Amazing span {
+  position: relative;
+}
+
+.Amazing span::after {
+  content: "";
+  position: absolute;
+  bottom: -0.3em;
+  right: 6.8em;
+  display: block;
+  height: 0.25em;
+  width: 3.25em;
+  background-color: #3a5aff;
+}
+
+.carousel h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-size: 3.6rem; /* 36px */
+  text-align: center;
+  color: #2f281e;
+}
+
+.carousel h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 2.4rem; /* 24px */
+  text-align: center;
+  color: #544837;
+}
+
+.carousel__track {
+  display: flex;
+  gap: 3rem; /* 30px */
+}
+
+.carousel__slide {
+  flex-shrink: 0;
+  opacity: 0.5;
+}
+
+.carousel__slide img {
+  display: block;
+  max-width: none;
+  height: auto;
+  border-radius: 2.4rem; /* 24px */
+}
+
+.carousel__slide--active {
+  opacity: 1;
+}
+
+.carousel__dots {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem; /* 12px */
+  margin-top: 3.2rem; /* 32px */
+}
+@media (max-width: 76.8rem) {
+  /* Скрываем боковые слайды, оставляем только активный */
+  .carousel__slide {
+    display: none;
+  }
+
+  .carousel__slide--active {
+    display: flex;
+    justify-content: center;
+    opacity: 1;
+    width: 100%;
+  }
+
+  .carousel__slide img {
+    max-width: 100%;
+    height: auto;
+    /* Убираем отрицательные маргины или фиксированную ширину, если были */
+  }
+
+  .carousel__track {
+    justify-content: center;
+    gap: 0;
+  }
+
+  .Amazing span::after {
+    right: 50%;
+    transform: translateX(50%);
+    width: 80%; /* Делаем полоску пропорциональной слову */
+  }
+}
+
+.dot {
+  width: 1rem; /* 10px */
+  height: 1rem;
+  border-radius: 50%;
+  background-color: #d9d9d9;
+}
+
+.dot--active {
+  background-color: var(--primary-color);
+}
+
+.game-code__banner {
+  background-color: #f9bf3b;
+  width: 100%;
+  height: 74.2rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.game-code__content {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.2rem;
+}
+
+.game-code__logo img {
+  height: 6rem; /* 60px */
+  filter: brightness(0) invert(1);
+}
+@media (max-width: 60rem) {
+  .game-code__logo img {
+    max-width: 80%;
+    height: auto; /* Чтобы сохранить пропорции */
+    display: block;
+    margin: 0 auto 20px; /* Центрируем и добавляем отступ снизу */
+  }
+}
+@media (max-width: 48rem) {
+  .game-code__input-wrapper {
+    width: 90%; /* Чтобы инпут сужался под экран телефона */
+  }
+}
+
+.game-code__input {
+  width: 100%;
+  padding: 2.5rem 7rem 2.5rem 3.5rem;
+  border-radius: 10rem;
+  font-size: 2.2rem;
+  border: none;
+  font-family: "Montserrat", sans-serif;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.05);
+  outline: none;
+  font-weight: 700;
+  color: #979797;
+}
+
+.game-code__input::placeholder {
+  color: #a3a3a3;
+  font-weight: 500;
+}
+
+.game-code__submit {
+  position: absolute;
+  right: 1rem; /* 10px */
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem; /* 5px */
+  display: flex;
+  align-items: center;
+}
+
+.game-code__submit img {
+  width: 3rem;
+  height: 3rem;
+}
+
+.game-code__hint {
+  color: #979797;
+  font-weight: 400;
+  font-size: 2rem; /* 14px */
+  font-family: "Montserrat", sans-serif;
+}
+
+.game-code__footer {
+  text-align: center;
+  padding: 4rem 0; /* 40px */
+  font-size: 2.4rem; /* 24px */
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  color: #2f281e;
+}
+
+.game-code__footer a {
+  color: #3f5cff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* --- How it works --- */
+
+.how-it-works {
+  /* Убираем отступ сверху, так как его теперь делает still-more */
+  padding: 0 0 8rem 0;
+  background-color: #fff;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 3.6rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  margin-bottom: 6rem;
+  isolation: isolate;
+}
+
+.section-title span {
+  position: relative;
+  z-index: 1; /* Текст должен быть сверху */
+}
+
+.section-title span::after {
+  content: "";
+  position: absolute;
+  bottom: -0.5rem;
+  left: 0;
+  width: 100%;
+  height: 0.8rem;
+  background-color: #3f5cff;
+  z-index: -1;
+}
+
+.work-step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10rem;
+  margin-bottom: 8rem;
+}
+
+.work-step--reverse {
+  flex-direction: row-reverse;
+}
+
+.work-step__image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.work-step__image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.work-step__content {
+  flex: 1;
+  max-width: 45rem;
+}
+
+.work-step__content h3 {
+  font-size: 3.6rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #2f281e;
+}
+
+.work-step__content p {
+  font-size: 2.8rem;
+  line-height: 1.6;
+  color: #544837;
+  font-weight: 500;
+}
+
+@media (max-width: 76.8rem) {
+  /* 768px */
+  .work-step,
+  .work-step--reverse {
+    flex-direction: column;
+    text-align: center;
+    gap: 3rem;
+  }
+
+  .work-step__content {
+    max-width: 100%;
+  }
+}
+.still-more {
+  text-align: center;
+  /* 54px от оранжевого блока */
+  padding-top: 5.4rem;
+  /* 112px до заголовка "How does..." */
+  padding-bottom: 11.2rem;
+  font-size: 3.6rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  color: #2f281e;
+  background-color: #fff; /* Фон белый, как у секции ниже */
+}
+
+.still-more a {
+  color: #3f5cff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.customers {
+  background-color: #3f5cff;
+  color: #fff;
+  padding: 10rem 0;
+}
+
+/* --- Заголовок и линия 116x8 --- */
+.customers__title {
+  text-align: center;
+  font-size: 3.6rem;
+  font-weight: 700;
+  margin-bottom: 8rem;
+  /* Убрали flex-direction, чтобы текст не разваливался */
+}
+
+.customers__title span {
+  position: relative;
+  display: inline-block; /* Позволяет задать ширину линии относительно слова */
+  padding-bottom: 1rem;
+}
+.customers__title span::after {
+  content: "";
+  position: absolute;
+  bottom: -0.5rem; /* Опускаем линию чуть ниже текста */
+  left: 1rem;
+  transform: translateX(-50%);
+  width: 11.6rem; /* Ровно 116px */
+  height: 0.8rem; /* Ровно 8px */
+  background-color: #fff;
+}
+
+/* --- Сетка --- */
+.customers__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 110rem;
+  margin: 0 auto;
+}
+
+.customers__left {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 4rem; /* Отступ от картинки до разделителя */
+}
+
+.customer-main-img {
+  max-width: 50rem;
+  height: auto;
+}
+
+/* --- Разделитель 2x314 (примерно) --- */
+.customers__right {
+  flex: 1;
+  border-left: 0.2rem solid rgba(255, 255, 255, 0.4);
+  height: 31.4rem; /* Фиксированная высота линии из макета */
+  padding-left: 6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Текст будет по центру высоты линии */
+}
+
+.customers__right h3 {
+  font-size: 2.4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  font-size: 1.8rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.customers__right p {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  max-width: 45rem;
+  font-weight: 500;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* --- ЛОГОТИП*/
+.norwegian-logo {
+  max-width: 18rem;
+  margin-top: 3rem;
+  /* grayscale(1) — делает всё ч/б (буквы белые, фон серый).
+     brightness(0.5) — приглушает фон.
+     sepia(1) + hue-rotate + saturate — красят серый фон в синий, 
+     но оставляют белый белым.
+  */
+  filter: grayscale(100%) brightness(80%) sepia(100%) hue-rotate(190deg)
+    saturate(900%) contrast(120%);
+}
+
+.customers__dots {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 6rem;
+}
+
+.customers-dot {
+  width: 1.2rem;
+  height: 1.2rem;
+  background-color: #ffffff;
+  /* opacity: 0.4; */
+  border-radius: 50%;
+}
+
+.customers-dot--active {
+  opacity: 1;
+  background-color: #f9bf3b;
+}
+
+@media (max-width: 76.8rem) {
+  .customers__inner {
+    flex-direction: column; /* Картинка сверху, текст снизу */
+    text-align: center;
+    gap: 3rem;
+  }
+
+  .customers__left {
+    padding-right: 0;
+    justify-content: center;
+  }
+
+  .customer-main-img {
+    max-width: 100%; /* Чтобы не вылезала за экран */
+    height: auto;
+  }
+
+  .customers__right {
+    border-left: none; /* Убираем вертикальную полосу */
+    border-top: 0.2rem solid rgba(255, 255, 255, 0.4); /* Делаем горизонтальную */
+    height: auto; /* Снимаем фиксированную высоту */
+    padding-left: 0;
+    padding-top: 3rem;
+    align-items: center;
+  }
+
+  .customers__title span::after {
+    left: 50%; /* Центрируем линию под заголовком */
+  }
+}
+.ready {
+  padding: 10rem 0;
+  background-color: #fff; /* Или другой цвет из макета */
+}
+
+.ready__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8rem; /* Расстояние между картинкой и текстом */
+}
+
+.ready__image {
+  flex: 1;
+  max-width: 50%;
+}
+
+.ready__image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ready__content {
+  flex: 1;
+}
+
+.ready__title {
+  font-size: 6.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 2.4rem;
+  color: #1f2937; /* Темный цвет из проекта */
+}
+
+.ready__buttons {
+  display: flex;
+  gap: 2rem;
+}
+
+/* Адаптив для планшетов и телефонов */
+@media (max-width: 992px) {
+  .ready__wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 4rem;
+  }
+
+  .ready__image {
+    max-width: 80%;
+  }
+
+  .ready__text {
+    margin: 0 auto 4rem;
+  }
+
+  .ready__buttons {
+    justify-content: center;
+  }
+}
+.ready__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 равные колонки */
+  gap: 3rem;
+  margin-bottom: 10rem; /* Отступ до блока с картинкой */
+}
+
+.stat-item {
+  padding-left: 2rem; /* Отступ текста от полоски */
+  border-left: 0.6rem solid; /* Толщина полоски */
+}
+
+.stat-item p {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #1f2937;
+}
+
+.stat-item--blue {
+  border-color: #3a5aff;
+}
+.stat-item--lblue {
+  border-color: #3cc5ff;
+}
+.stat-item--red {
+  border-color: #ff3b53;
+}
+.stat-item--yellow {
+  border-color: #ffc43b;
+}
+
+@media (max-width: 992px) {
+  .ready__stats {
+    grid-template-columns: repeat(2, 1fr); /* 2х2 на планшетах */
+  }
+}
+
+@media (max-width: 576px) {
+  .ready__stats {
+    grid-template-columns: 1fr; /* В одну колонку на телефонах */
+  }
+}
+
+.footer {
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 8rem 0 4rem;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.4rem;
+  opacity: 0.9;
+}
+
+.footer a:hover {
+  opacity: 1;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, 1fr);
+  gap: 6rem;
+  margin-bottom: 6rem;
+}
+
+.footer__col h4 {
+  font-size: 2rem;
+  font-family: "Montserrat";
+  font-weight: 700;
+  margin-bottom: 2.4rem;
+}
+
+.footer__col a {
+  display: block;
+  margin-bottom: 1.6rem;
+  font-size: 1.6rem;
+  font-family: "Montserrat";
+  font-weight: 500;
+}
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.4rem;
+  opacity: 0.8;
+}
+
+.footer__partners {
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 1024px) {
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-family: "Montserrat";
+    font-weight: 500;
+  }
+}
+.footer__title {
+  font-weight: 700;
+  font-family: "Poppins";
+  font-size: 1.2rem;
+}
+
+@media (max-width: 48rem) {
+  /* 1. Глобальный сброс для предотвращения вылетов */
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .container {
+    padding: 0 2rem; /* Уменьшаем отступы по бокам */
+  }
+
+  /* 2. Исправляем Карусель (она больше всего растягивала экран) */
+  .carousel {
+    max-width: 100vw;
+    width: 100%;
+  }
+
+  .carousel__track {
+    width: 100%;
+    gap: 0;
+  }
+
+  .carousel__slide--active {
+    width: 100%;
+  }
+
+  .carousel__slide img {
+    width: 100%; /* Картинка не должна быть шире экрана */
+    height: auto;
+    border-radius: 1.2rem;
+  }
+
+  /* 3. Исправляем оранжевый блок с кодом игры */
+  .game-code__banner {
+    height: auto;
+    padding: 6rem 2rem; /* Вместо фиксированной высоты */
+  }
+
+  .game-code__input-wrapper {
+    width: 100%; /* Занимает всю ширину контейнера */
+    max-width: 33rem; /* Но не больше типичного экрана телефона */
+  }
+
+  .game-code__input {
+    font-size: 1.6rem; /* Уменьшаем шрифт, чтобы не ломался инпут */
+    padding: 2rem 6rem 2rem 2.5rem;
+  }
+
+  /* 4. Исправляем "How it works" и "Ready to..." */
+  .work-step__content h3,
+  .ready__title {
+    font-size: 2.8rem; /* Уменьшаем гигантские заголовки */
+  }
+
+  .work-step__content p {
+    font-size: 1.8rem; /* Уменьшаем слишком крупный текст */
+  }
+
+  .ready__stats {
+    grid-template-columns: 1fr !important; /* Строго в одну колонку */
+    gap: 2rem;
+  }
+
+  /* 5. Исправляем Hero Section (шапку) */
+  .hero h1 {
+    font-size: 4.2rem; /* Чтобы "Make learning fun" влезало в строку */
+  }
+
+  .hero__text {
+    font-size: 1.8rem;
+  }
+
+  /* 6. Секция Customers */
+  .customers__right h3 {
+    font-size: 2rem;
+  }
+
+  .customers__right p {
+    font-size: 1.4rem;
+  }
+}
+
+/* Фикс для футера, чтобы иконки не вылезали */
+@media (max-width: 37.5rem) {
+  .footer__apps,
+  .footer__socials {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}
